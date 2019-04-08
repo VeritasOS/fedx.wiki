@@ -63,6 +63,6 @@ FedX supports to use resolvable endpoints as federation members. These resolvabl
 <http://myNtiveStore> a sd:Service ;
 	fedx:store "ResolvableRepository" ;
 	fedx:repositoryName "myNativeStore" .
-</pre>
+```
 
 Note that also hybrid combinations are possible.
