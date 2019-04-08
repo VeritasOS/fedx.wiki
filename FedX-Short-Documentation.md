@@ -28,7 +28,7 @@ Data cloud.
 
 Note that depending on the load of the SPARQL endpoints, sometimes query execution may take a few seconds.
 
-Further examples and usage scenarios (e.g. Output-format, federation setup, programmatic usage, etc.) can be found below in the documentation of the CLI.
+Further examples and usage scenarios (e.g. Output-format, federation setup, programmatic usage, etc.) can be found below in the documentation of the [[CLI|FedX-CLI]].
 
 
 ## System overview
