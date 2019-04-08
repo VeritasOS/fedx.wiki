@@ -7,7 +7,7 @@ techniques and is thus a highly scalable solution for practical federated query 
 
 ## Core Features
 
-* Virtual Integration* of heterogeneous Linked Data sources (e.g. as SPARQL endpoints)
+* Virtual Integration of heterogeneous Linked Data sources (e.g. as SPARQL endpoints)
 * Transparent access to data sources through a federation
 * Efficient query processing in federated environments
 * On-demand federation setup at query time
