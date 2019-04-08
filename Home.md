@@ -7,7 +7,7 @@ techniques and is thus a highly scalable solution for practical federated query 
 
 ## Core Features
 
-* *Virtual Integration* of heterogeneous Linked Data sources (e.g. as SPARQL endpoints)
+* Virtual Integration* of heterogeneous Linked Data sources (e.g. as SPARQL endpoints)
 * Transparent access to data sources through a federation
 * Efficient query processing in federated environments
 * On-demand federation setup at query time
@@ -18,15 +18,15 @@ techniques and is thus a highly scalable solution for practical federated query 
 
 ## FedX Documentation
 
-* FedX Short Documentation: General overview about the system, Getting started, Usage snippets
-* Using the CLI: documentation of the CLI</li>
-* FedX in Java: setting up a federation in Java
-* FedX with RDF4J: using FedX in the RDF4J workbench
-* Configuring FedX: configuration possibilities of FedX
-* Data Configuration: configuring federation members via a data config
-* FedX Logging: logging configuration of FedX
-* FedX Monitoring: monitoring facilities of FedX</li>
-</ol>
+* [[FedX-Short-Documentation|FedX Short Documentation]]: General overview about the system, Getting started, Usage snippets
+* [[Using the CLI|FedX-CLI|]]: documentation of the CLI
+* [[FedX-In-Java|FedX in Java]]: setting up a federation in Java
+* [[FedX with RDF4J|FedX-In-RDF4J-Server]]: using FedX in the RDF4J workbench
+* [[Configuring FedX|FedX-Configuration]]: configuration possibilities of FedX
+* [[Data Configuration|FedX-Data-Configuration]]: configuring federation members via a data config
+* [FedX Logging](https://github.com/VeritasOS/fedx/wiki/Logging-&-Monitoring): logging configuration of FedX
+* [FedX Monitoring](https://github.com/VeritasOS/fedx/wiki/Logging-&-Monitoring): monitoring facilities of FedX
+
 
 
 ## License Information
