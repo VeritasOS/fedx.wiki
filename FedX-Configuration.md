@@ -39,4 +39,37 @@ FedX supports to define the maximum execution time for a query. This can be set 
 
 Note that the query engine attempts to abort any running evaluation of a subquery when the maximum execution time has reached.
 
-If a query timeout occurs, a QueryInterruptedException is thrown.
+If a query timeout occurs, a _QueryInterruptedException_ is thrown.
+
+
+## Prefix declarations
+
+FedX allows to (optionally) define commonly used prefixes (e.g. rdf, foaf, etc.) in a 
+configuration file. These configured prefixes are then automatically inserted into a query,
+meaning that the user does not have to specify full URIs nor the PREFIX declaration in the 
+query.
+
+The prefixes can be either specified in a configuration file as key-value pairs or directly
+configured via Java code (see examples below). When using a configuration file, this can be 
+configured via the _prefixDeclarations_ property.
+
+**Example: Prefix configuration via configuration file**
+
+```
+# this file contains a set of prefix declarations
+=http://example.org/
+foaf=http://xmlns.com/foaf/0.1/
+rdf=http://www.w3.org/1999/02/22-rdf-syntax-ns#
+dbpedia=http://dbpedia.org/ontology/
+```
+
+
+**Example: Setting prefixes at runtime**
+
+The QueryManager can be used to define additional prefixes at runtime.
+
+```
+QueryManager qm = FederationManager.getInstance().getQueryManager();
+qm.addPrefixDeclaration("rdf", "http://www.w3.org/1999/02/22-rdf-syntax-ns#");
+qm.addPrefixDeclaration("dbpedia", "http://dbpedia.org/ontology/");
+```
