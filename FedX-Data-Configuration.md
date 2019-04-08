@@ -54,7 +54,7 @@ DBpedia. Moreover note that for convenience the public DBpedia endpoint is autom
 
 ## Example 4: Federation with resolvable endpoints:
 
-FedX supports to use resolvable endpoints as federation members. These resolvable repositories are not managed by FedX, but are resolved using a provided _RepositoryResolver_. An example use case is to reference a repository managed by the rdf4j-server (see here for details). Alternatively, any custom resolver can be provided to FedX during the initialization using the _FedXFactory_.
+FedX supports to use resolvable endpoints as federation members. These resolvable repositories are not managed by FedX, but are resolved using a provided _RepositoryResolver_. An example use case is to reference a repository managed by the rdf4j-server (see [[FedX with RDF4J|here]] for details). Alternatively, any custom resolver can be provided to FedX during the initialization using the _FedXFactory_.
 
 ```
 @prefix sd: <http://www.w3.org/ns/sparql-service-description#> .
