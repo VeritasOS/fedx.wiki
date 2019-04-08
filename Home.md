@@ -39,7 +39,3 @@ FedX is licensed under the Apache License 2.0 for use in open source application
 If you have any questions, concerns or if you find any bugs, please do not hesitate to contact us
 via our Github page: https://github.com/VeritasOS/fedx
 
-(c) 2011-2018 fluid Operations AG   
-(c) 2018-2019 Veritas Technologies LLC   
-[http://www.veritas.com](http://www.veritas.com) 
-Last updated: 01.04.2019
