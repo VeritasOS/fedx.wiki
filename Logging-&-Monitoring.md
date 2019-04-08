@@ -23,8 +23,8 @@ to _logs/queryLog.log_. For logging the _QueryLog_ service is used, which intern
 
 There are two ways of seeing the optimized query plan:
 
-a) by setting _debugQueryPlan=true_, the query plan is printed to stdout (which is handy in the CLI or for debugging)
-b) by setting _monitoring.logQueryPlan=true_ the optimized query plan is written to a variable local to the executing thread.The optimized query plan can be retrieved via the _QueryPlanLog _service, as illustrated in the following abstract snippet.
+a) by setting _debugQueryPlan=true_, the query plan is printed to stdout (which is handy in the CLI or for debugging). 
+b) by setting _monitoring.logQueryPlan=true_ the optimized query plan is written to a variable local to the executing thread.The optimized query plan can be retrieved via the _QueryPlanLog_ service, as illustrated in the following abstract snippet.
  
 ```
 Config.initialize();
