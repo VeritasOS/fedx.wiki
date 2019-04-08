@@ -1,4 +1,4 @@
-Federation members can be added to a federation either directly as a list of endpoints, or using a data configuration file (see Java examples). In a data configuration the federation members are specified using turtle syntax.
+Federation members can be added to a federation either directly as a list of endpoints, or using a data configuration file (see [[Java Examples|FedX in Java]]). In a data configuration the federation members are specified using turtle syntax.
 
 
 ## Example 1: SPARQL Federation:
