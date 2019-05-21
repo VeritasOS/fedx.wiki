@@ -16,19 +16,7 @@ techniques and is thus a highly scalable solution for practical federated query 
 
 ## Getting Started
 
-As simple as that, FedX provides a comprehensive command line interface to get started without any
-prerequisites. Just start the CLI (cli.bat/cli.sh) and access real SPARQL endpoints from the Linked Open
-Data cloud.
-
-**Example:** Evaluate the SPARQL query q1 (to be found in examples\q1.txt) at the live DBpedia and SemanticWebDogFood endpoints, and collect all conference events that are located in Germany.
-
-```
-> cli -d examples\DBpediaSemanticWebDogFood.ttl @q examples\q1.txt
-```
-
-Note that depending on the load of the SPARQL endpoints, sometimes query execution may take a few seconds.
-
-Further examples and usage scenarios (e.g. Output-format, federation setup, programmatic usage, etc.) can be found below in the documentation of the [[CLI|FedX-CLI]].
+Refer to [[Getting Started|Getting-Started]].
 
 
 ## System overview
