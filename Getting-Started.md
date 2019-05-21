@@ -29,7 +29,7 @@ FedXRepository repository = FedXFactory.newFederation()
 	.withSparqlEndpoint("https://query.wikidata.org/sparql")
 	.create();
 		
-		try (RepositoryConnection conn = repository.getConnection()) {
+try (RepositoryConnection conn = repository.getConnection()) {
 
 	String query = 
 		"PREFIX wd: <http://www.wikidata.org/entity/> "
