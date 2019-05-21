@@ -18,7 +18,8 @@ techniques and is thus a highly scalable solution for practical federated query 
 
 ## FedX Documentation
 
-* [[FedX-Short-Documentation|FedX Short Documentation]]: General overview about the system, Getting started, Usage snippets
+* [[Getting started|Getting-Started]]: Scenarios to get started with using FedX
+* [[FedX-Short-Documentation|FedX Short Documentation]]: General overview about the system
 * [[Using the CLI|FedX-CLI|]]: documentation of the CLI
 * [[FedX-In-Java|FedX in Java]]: setting up a federation in Java
 * [[FedX with RDF4J|FedX-In-RDF4J-Server]]: using FedX in the RDF4J workbench
